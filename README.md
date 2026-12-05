@@ -1,6 +1,6 @@
 # TJKLLC — Official Website for TJK LLC
 
-Zero-build static corporate website for **TJK LLC** (`tjk-llc.com`), prepared for free static-asset hosting on **Cloudflare Workers** and structured for Meta Business Verification.
+Zero-build static corporate website for **TJK LLC** (`tjkllc.dev`), prepared for free static-asset hosting on **Cloudflare Workers** and structured for Meta Business Verification.
 
 ## Files
 
@@ -26,17 +26,17 @@ Zero-build static corporate website for **TJK LLC** (`tjk-llc.com`), prepared fo
 npx wrangler deploy
 ```
 
-### Connecting `tjk-llc.com`
-1. Register `tjk-llc.com` through Cloudflare Registrar (its DNS zone is created automatically).
-2. In the Worker's **Settings -> Domains & Routes**, add `tjk-llc.com` and `www.tjk-llc.com` (or uncomment `routes` in `wrangler.jsonc` and redeploy).
-3. Enable **Cloudflare Email Routing** for `contact@tjk-llc.com` so you can receive Meta domain verification emails.
+### Connecting `tjkllc.dev`
+1. Register `tjkllc.dev` through Cloudflare Registrar (its DNS zone is created automatically).
+2. In the Worker's **Settings -> Domains & Routes**, add `tjkllc.dev` and `www.tjkllc.dev` (or uncomment `routes` in `wrangler.jsonc` and redeploy).
+3. Enable **Cloudflare Email Routing** for `contact@tjkllc.dev` so you can receive Meta domain verification emails.
 
 ## Updating Entity / Meta Verification Details
 
 ```bash
 node configure.mjs \
-  --domain "tjk-llc.com" \
-  --email "contact@tjk-llc.com" \
+  --domain "tjkllc.dev" \
+  --email "contact@tjkllc.dev" \
   --location "Texas, USA" \
   --address "5900 Balcones Drive, Suite 100, Austin, TX 78731" \
   --meta-token "PASTE_META_DOMAIN_VERIFICATION_CODE"

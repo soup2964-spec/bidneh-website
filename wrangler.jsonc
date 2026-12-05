@@ -8,10 +8,9 @@
     "directory": ".",
     "html_handling": "drop-trailing-slash",
     "not_found_handling": "404-page"
-  }
-  // Uncomment after adding tjk-llc.com to your Cloudflare DNS zone:
-  // "routes": [
-  //   { "pattern": "tjk-llc.com", "custom_domain": true },
-  //   { "pattern": "www.tjk-llc.com", "custom_domain": true }
-  // ]
+  },
+  "routes": [
+    { "pattern": "tjkllc.dev", "custom_domain": true },
+    { "pattern": "www.tjkllc.dev", "custom_domain": true }
+  ]
 }

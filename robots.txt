@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tjk-llc.com/sitemap.xml
+Sitemap: https://tjkllc.dev/sitemap.xml
