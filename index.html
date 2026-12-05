@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TJKLLC — TJK LLC | Software &amp; Digital Product Studio</title>
-  <meta name="description" content="TJKLLC is the official website of TJK LLC, a Texas software and digital product company building and operating consumer web platforms." />
+  <title>TJKLLC — TJK LLC | Software Studio</title>
+  <meta name="description" content="TJKLLC is the official website of TJK LLC, an independent Austin, Texas software company building consumer web platforms." />
   <link rel="canonical" href="https://tjkllc.com/" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=4" />
 
   <!-- META_VERIFICATION_START -->
   <!-- Meta Domain Verification: run `node configure.mjs` or paste Meta's <meta name="facebook-domain-verification" content="..." /> tag here -->
@@ -15,13 +15,13 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="TJKLLC" />
   <meta property="og:title" content="TJKLLC — TJK LLC" />
-  <meta property="og:description" content="Official website of TJK LLC — independent software and digital product studio." />
+  <meta property="og:description" content="Official website of TJK LLC — independent software and digital products." />
   <meta property="og:url" content="https://tjkllc.com/" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 
   <script type="application/ld+json">
   {
@@ -39,7 +39,7 @@
       "postalCode": "78731",
       "addressCountry": "US"
     },
-    "description": "TJK LLC is an independent Texas software and digital product studio building and operating consumer web applications and creative platforms.",
+    "description": "TJK LLC is an independent Texas software studio building and operating consumer web applications and creative platforms.",
     "brand": [
       {
         "@type": "Brand",
@@ -51,187 +51,141 @@
   </script>
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header site-header--sticky" id="siteHeader">
     <div class="container header-inner">
-      <a href="index.html" class="brand" aria-label="TJKLLC Home">
-        <span class="brand-mark" aria-hidden="true"><span>T</span></span>
-        <span>TJKLLC</span>
-        <span class="brand-tag">TJK LLC</span>
-      </a>
-      <nav class="nav" aria-label="Primary">
+      <div class="header-left">
         <a href="#about">About</a>
         <a href="#products">Products</a>
-        <a href="#contact" class="nav-cta">Contact</a>
+      </div>
+
+      <a href="index.html" class="brand-wordmark" aria-label="TJKLLC Home">TJKLLC</a>
+
+      <nav class="nav-mono" aria-label="Primary">
+        <a href="https://chapterfy.io" target="_blank" rel="noopener noreferrer">Chapterfy &#8599;</a>
+        <a href="#contact">Contact</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="3" y1="8" x2="21" y2="8"/>
+            <line x1="3" y1="16" x2="21" y2="16"/>
+          </svg>
+        </button>
       </nav>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+      <a href="https://chapterfy.io" target="_blank" rel="noopener noreferrer">Chapterfy &#8599;</a>
     </div>
   </header>
 
   <main>
-    <!-- Hero -->
-    <section class="hero">
-      <div class="hero-grid-bg" aria-hidden="true"></div>
-      <div class="hero-glow" aria-hidden="true"></div>
+    <!-- 1. Framed Deep-Forest Hero -->
+    <section class="framed-dark hero-stage">
+      <div class="frame-border" aria-hidden="true"></div>
+      <svg class="frame-corner frame-corner--tl" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 22V10C2 5.58 5.58 2 10 2H22" stroke="currentColor" stroke-width="1.2"/><circle cx="7" cy="7" r="1.5" fill="currentColor"/></svg>
+      <svg class="frame-corner frame-corner--tr" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 22V10C2 5.58 5.58 2 10 2H22" stroke="currentColor" stroke-width="1.2"/><circle cx="7" cy="7" r="1.5" fill="currentColor"/></svg>
+      <svg class="frame-corner frame-corner--bl" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 22V10C2 5.58 5.58 2 10 2H22" stroke="currentColor" stroke-width="1.2"/><circle cx="7" cy="7" r="1.5" fill="currentColor"/></svg>
+      <svg class="frame-corner frame-corner--br" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 22V10C2 5.58 5.58 2 10 2H22" stroke="currentColor" stroke-width="1.2"/><circle cx="7" cy="7" r="1.5" fill="currentColor"/></svg>
 
-      <div class="container hero-inner">
-        <div>
-          <div class="eyebrow">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>TJK LLC &middot; Software &amp; Digital Products</span>
+      <div class="container hero-inner-frame">
+        <div class="hero-composition">
+          <div class="hero-title-left">
+            <h1 class="hero-display">Software</h1>
           </div>
-          <h1>TJKLLC<span class="accent-dot">.</span></h1>
-          <p class="hero-lead">
-            Independent software studio and digital product operator.
-            <strong>TJK LLC</strong> designs, builds, and operates focused consumer web applications and creative tools.
-          </p>
-          <div class="hero-actions">
-            <a href="#products" class="btn btn-primary">View Products &rarr;</a>
-            <a href="#contact" class="btn btn-secondary">Contact TJK LLC</a>
+
+          <div class="hero-art-wrap">
+            <div class="hero-art-card">
+              <img src="assets/hero-art.jpg?v=4" alt="Classical sunlit studio painting with an antique brass armillary sphere, prism, and open book" />
+            </div>
           </div>
-        </div>
 
-        <aside class="entity-card" aria-label="Company Overview">
-          <div class="entity-card-head">
-            <span class="entity-card-title">Entity Record</span>
-            <span class="pill-verified">Active</span>
-          </div>
-          <ul class="spec-list">
-            <li class="spec-row">
-              <span class="spec-key">Legal Name</span>
-              <span class="spec-val">TJK LLC</span>
-            </li>
-            <li class="spec-row">
-              <span class="spec-key">Brand</span>
-              <span class="spec-val">TJKLLC</span>
-            </li>
-            <li class="spec-row">
-              <span class="spec-key">Structure</span>
-              <span class="spec-val">Limited Liability Company</span>
-            </li>
-            <li class="spec-row">
-              <span class="spec-key">Jurisdiction</span>
-              <span class="spec-val"><!-- LOCATION_VALUE -->Texas, USA<!-- /LOCATION_VALUE --></span>
-            </li>
-            <li class="spec-row">
-              <span class="spec-key">Email</span>
-              <span class="spec-val"><a href="mailto:contact@tjkllc.com">contact@tjkllc.com</a></span>
-            </li>
-            <!-- OPTIONAL_PHONE_ROW_START --><!-- OPTIONAL_PHONE_ROW_END -->
-          </ul>
-        </aside>
-      </div>
-    </section>
-
-    <!-- What We Do -->
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-header reveal">
-          <div>
-            <p class="section-kicker">01 / Overview</p>
-            <h2 class="section-title">Focused digital products,<br />built to last.</h2>
-          </div>
-          <p class="section-sub">
-            TJK LLC is a privately held software company operating direct-to-consumer web applications, digital publishing tools, and online commerce infrastructure.
-          </p>
-        </div>
-
-        <div class="pillars reveal">
-          <article class="pillar">
-            <div class="pillar-num">01</div>
-            <h3>Consumer Software</h3>
-            <p>
-              Clean, self-serve web applications engineered for speed, reliability, and intuitive user workflows across desktop and mobile.
-            </p>
-          </article>
-          <article class="pillar">
-            <div class="pillar-num">02</div>
-            <h3>AI Creative Tools</h3>
-            <p>
-              Practical AI-assisted writing, audio, and media tools that help everyday creators turn raw ideas into finished digital work.
-            </p>
-          </article>
-          <article class="pillar">
-            <div class="pillar-num">03</div>
-            <h3>Product Operations</h3>
-            <p>
-              End-to-end ownership of engineering, Stripe billing, customer support, privacy compliance, and international digital marketing.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Operated Products -->
-    <section class="section" id="products">
-      <div class="container">
-        <div class="section-header reveal">
-          <div>
-            <p class="section-kicker">02 / Portfolio</p>
-            <h2 class="section-title">Operated by TJK LLC</h2>
-          </div>
-          <p class="section-sub">
-            Digital platforms and software properties owned and operated under TJK LLC.
-          </p>
-        </div>
-
-        <div class="products-grid reveal">
-          <article class="product-card">
-            <div>
-              <div class="product-top">
-                <span class="product-badge product-badge--live">Live Product</span>
-                <span class="product-meta">chapterfy.io</span>
-              </div>
-              <h3>Chapterfy</h3>
+          <div class="hero-title-right">
+            <div class="hero-display" aria-hidden="true">that<br /><em>endures.</em></div>
+            <div class="hero-sub-block">
               <p>
-                An online writing and audiobook workspace helping authors plan, draft, edit, and export complete books in English and German. Operated by TJK LLC.
+                <strong>TJK LLC</strong> builds and operates focused consumer web applications and AI creative tools from Austin, Texas.
               </p>
+              <a href="#products" class="btn btn-ivory">Explore Products</a>
             </div>
-            <div class="product-foot">
-              <span class="product-meta">Digital Publishing &middot; Web App</span>
-              <a class="product-link" href="https://chapterfy.io" target="_blank" rel="noopener noreferrer">
-                Visit Chapterfy &#8599;
-              </a>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <div>
-              <div class="product-top">
-                <span class="product-badge">Studio R&amp;D</span>
-                <span class="product-meta">TJK LLC</span>
-              </div>
-              <h3>TJK Labs</h3>
-              <p>
-                Internal software development and experimentation hub building next-generation consumer utilities, digital media experiences, and workflow automation.
-              </p>
-            </div>
-            <div class="product-foot">
-              <span class="product-meta">Internal Ventures &middot; Software</span>
-              <a class="product-link" href="#contact">
-                Partner with us &rarr;
-              </a>
-            </div>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact & Official Info -->
-    <section class="section" id="contact">
+    <!-- 2. Simple Sunlit Linen Overview -->
+    <section class="linen-surface intro-section" id="products">
       <div class="container">
-        <div class="section-header reveal">
+        <div class="intro-grid reveal">
           <div>
-            <p class="section-kicker">03 / Contact</p>
-            <h2 class="section-title">Get in touch</h2>
+            <h2 class="editorial-h2">
+              Independent software, built with care.
+            </h2>
+
+            <div class="two-col-notes">
+              <div class="note-col">
+                <p class="note-kicker">Flagship Product</p>
+                <h3>Chapterfy</h3>
+                <p>
+                  An online writing and audiobook studio helping authors plan, write, and export complete books in English and German.
+                </p>
+              </div>
+              <div class="note-col">
+                <p class="note-kicker">Studio R&amp;D</p>
+                <h3>TJK Labs</h3>
+                <p>
+                  Internal software engineering and product ventures owned, built, and supported end to end by TJK LLC.
+                </p>
+              </div>
+            </div>
+
+            <a href="https://chapterfy.io" target="_blank" rel="noopener noreferrer" class="btn btn-forest btn-full">
+              Visit Chapterfy &#8599;
+            </a>
           </div>
-          <p class="section-sub">
-            For business inquiries, partnerships, customer support, or compliance requests, contact TJK LLC directly.
+
+          <div class="overview-plate">
+            <img src="assets/overview-art.jpg?v=4" alt="Classical sunlit oil painting of a brass compass, open book, and bluebird on a stone ledge" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Clean 50/50 Editorial Split -->
+    <section class="mosaic-grid" id="about">
+      <div class="mosaic-cell mosaic-cell--photo">
+        <img src="assets/hand-prism.jpg?v=4" alt="Classical oil painting of an open hand reaching upward toward a floating brass and crystal geometric icosahedron" />
+      </div>
+
+      <div class="mosaic-cell mosaic-cell--dark">
+        <div class="mosaic-statement reveal">
+          <p class="mosaic-amber">Simple by design.</p>
+          <p class="mosaic-big-serif">
+            Quiet, reliable web applications—<strong>engineered, operated, and supported under one roof by TJK&nbsp;LLC.</strong>
+          </p>
+          <a href="#contact" class="btn btn-ivory">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Contact & Official Corporate Standing -->
+    <section class="linen-surface contact-section" id="contact">
+      <div class="container">
+        <div class="contact-head reveal">
+          <div>
+            <p class="note-kicker">Contact &amp; Legal</p>
+            <h2 class="editorial-h2" style="margin-bottom: 0;">Connect with TJK&nbsp;LLC</h2>
+          </div>
+          <p>
+            For business inquiries, customer support, partnerships, or verification requests, contact our team directly.
           </p>
         </div>
 
         <div class="contact-grid reveal">
           <div class="contact-panel">
             <h3>Direct Inquiry</h3>
-            <p>Email our team directly or compose a message below.</p>
+            <p>Email us directly or compose a message below.</p>
 
             <div class="email-box">
               <a href="mailto:contact@tjkllc.com">contact@tjkllc.com</a>
@@ -239,59 +193,71 @@
             </div>
 
             <form class="contact-form" id="contactForm" data-email="contact@tjkllc.com">
-              <div class="field">
-                <label for="name">Name</label>
-                <input id="name" name="name" type="text" placeholder="Your name" required />
-              </div>
-              <div class="field">
-                <label for="email">Email</label>
-                <input id="email" name="email" type="email" placeholder="you@company.com" required />
+              <div class="field-row">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input id="name" name="name" type="text" placeholder="Your name" required />
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" placeholder="you@company.com" required />
+                </div>
               </div>
               <div class="field">
                 <label for="message">Message</label>
                 <textarea id="message" name="message" placeholder="How can TJK LLC help?" required></textarea>
               </div>
-              <button type="submit" class="btn btn-primary">Open Email Draft &rarr;</button>
+              <button type="submit" class="btn btn-forest">Open Email Draft &rarr;</button>
               <p class="form-note">Typical response time: 1&ndash;2 business days.</p>
             </form>
           </div>
 
-          <div class="legal-box">
-            <p class="section-kicker">Business Verification &amp; Legal</p>
-            <h3>Company Information</h3>
-            <p>
-              Official corporate information for TJK LLC and its operated digital services.
-            </p>
+          <aside class="legal-box" aria-label="Official Company Information">
+            <div>
+              <div class="legal-head">
+                <p class="legal-kicker">Corporate Information</p>
+                <span class="pill-verified">Active Entity</span>
+              </div>
+              <h3>TJK LLC</h3>
+              <p>
+                Official legal details for TJK LLC and its operated software products.
+              </p>
 
-            <ul class="legal-specs">
-              <li>
-                <span class="k">Legal Business Name</span>
-                <span class="v">TJK LLC</span>
-              </li>
-              <li>
-                <span class="k">DBA / Website</span>
-                <span class="v">TJKLLC (tjkllc.com)</span>
-              </li>
-              <li>
-                <span class="k">Entity Type</span>
-                <span class="v">Limited Liability Company</span>
-              </li>
-              <li>
-                <span class="k">Registered Location</span>
-                <span class="v"><!-- ADDRESS_VALUE -->5900 Balcones Drive, Suite 100, Austin, TX 78731<!-- /ADDRESS_VALUE --></span>
-              </li>
-              <!-- OPTIONAL_PHONE_LEGAL_ROW_START --><!-- OPTIONAL_PHONE_LEGAL_ROW_END -->
-              <li>
-                <span class="k">Business Email</span>
-                <span class="v"><a href="mailto:contact@tjkllc.com">contact@tjkllc.com</a></span>
-              </li>
-            </ul>
+              <ul class="legal-specs">
+                <li>
+                  <span class="k">Legal Business Name</span>
+                  <span class="v">TJK LLC</span>
+                </li>
+                <li>
+                  <span class="k">Website</span>
+                  <span class="v">TJKLLC (tjkllc.com)</span>
+                </li>
+                <li>
+                  <span class="k">Entity Structure</span>
+                  <span class="v">Limited Liability Company</span>
+                </li>
+                <li>
+                  <span class="k">Jurisdiction</span>
+                  <span class="v"><!-- LOCATION_VALUE -->Texas, USA<!-- /LOCATION_VALUE --></span>
+                </li>
+                <li>
+                  <span class="k">Registered Office</span>
+                  <span class="v"><!-- ADDRESS_VALUE -->5900 Balcones Drive, Suite 100, Austin, TX 78731<!-- /ADDRESS_VALUE --></span>
+                </li>
+                <!-- OPTIONAL_PHONE_ROW_START --><!-- OPTIONAL_PHONE_ROW_END -->
+                <!-- OPTIONAL_PHONE_LEGAL_ROW_START --><!-- OPTIONAL_PHONE_LEGAL_ROW_END -->
+                <li>
+                  <span class="k">Business Email</span>
+                  <span class="v"><a href="mailto:contact@tjkllc.com">contact@tjkllc.com</a></span>
+                </li>
+              </ul>
+            </div>
 
             <div class="legal-links">
               <a class="legal-link-pill" href="privacy.html">Privacy Policy &rarr;</a>
               <a class="legal-link-pill" href="terms.html">Terms of Service &rarr;</a>
             </div>
-          </div>
+          </aside>
         </div>
       </div>
     </section>
@@ -300,7 +266,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-copy">
-        &copy; 2026 <strong>TJK LLC</strong> (TJKLLC) &middot; Austin, TX. All rights reserved.
+        &copy; 2026 <strong>TJK LLC</strong> (TJKLLC) &middot; 5900 Balcones Drive, Suite 100, Austin, TX 78731. All rights reserved.
       </div>
       <nav class="footer-nav" aria-label="Footer">
         <a href="privacy.html">Privacy Policy</a>
@@ -311,6 +277,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>

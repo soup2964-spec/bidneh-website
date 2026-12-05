@@ -1,0 +1,17 @@
+// Cloudflare Workers with static assets (free, unmetered static hosting).
+// Deploy via Cloudflare Dashboard (Workers & Pages -> Import Git repository -> Deploy)
+// or locally via `npx wrangler deploy`.
+{
+  "name": "tjkllc-website",
+  "compatibility_date": "2026-12-05",
+  "assets": {
+    "directory": ".",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+  // Uncomment after adding tjkllc.com to your Cloudflare DNS zone:
+  // "routes": [
+  //   { "pattern": "tjkllc.com", "custom_domain": true },
+  //   { "pattern": "www.tjkllc.com", "custom_domain": true }
+  // ]
+}

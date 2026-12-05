@@ -1,43 +1,43 @@
 # TJKLLC — Official Website for TJK LLC
 
-Super-simple, zero-build static website for **TJK LLC** (`TJKLLC`), structured to make Meta Business Verification smooth and straightforward.
+Zero-build static corporate website for **TJK LLC** (`tjkllc.com`), prepared for free static-asset hosting on **Cloudflare Workers** and structured for Meta Business Verification.
 
 ## Files
 
-- `index.html` — Main landing page (hero, entity record, overview, operated products, contact & legal block)
+- `index.html` — Landing page (hero, Chapterfy & TJK Labs overview, editorial split, contact & corporate details)
 - `privacy.html` — Privacy Policy for TJK LLC
 - `terms.html` — Terms of Service & Legal Notice for TJK LLC
-- `styles.css` — Minimal Swiss-technical stylesheet (zero frameworks)
-- `script.js` — Subtle hero glow, copy-email button, mailto contact composer
-- `site.config.json` & `configure.mjs` — One-command updater for your exact LLC address, phone, domain, email, and Meta Domain Verification tag
+- `404.html` — Branded 404 page
+- `styles.css` & `script.js` — Editorial styling, mobile drawer, copy-email helper, mailto composer
+- `assets/` — Custom classical oil-painting editorial plates (`hero-art.jpg`, `overview-art.jpg`, `hand-prism.jpg`)
+- `wrangler.jsonc`, `.assetsignore`, `_headers` — Cloudflare Workers Static Assets deployment & security headers config
+- `site.config.json` & `configure.mjs` — One-command updater for address, phone, domain, email, and Meta Domain Verification tag
 
-## Before Submitting to Meta Business Verification
+## Deploy to Cloudflare
 
-Meta cross-checks your website against your IRS EIN letter / Articles of Organization and Meta Business Portfolio. Update `site.config.json` (or pass CLI flags) and run `node configure.mjs` before deploying:
+### Option A: Cloudflare Dashboard (Git Auto-Deploy)
+1. Go to **Cloudflare Dashboard -> Workers & Pages -> Create -> Workers -> Import a repository**.
+2. Select `soup2964-spec/bidneh-website` (branch: `main`).
+3. Leave **Build command** blank; **Deploy command**: `npx wrangler deploy`.
+4. Click **Save and Deploy** — `wrangler.jsonc` serves the static root with zero build step and `.assetsignore` excludes repo metadata files automatically.
+
+### Option B: CLI Deploy
+```bash
+npx wrangler deploy
+```
+
+### Connecting `tjkllc.com`
+1. Add `tjkllc.com` to your Cloudflare account and update nameservers at Register.com to Cloudflare's assigned nameservers.
+2. In the Worker's **Settings -> Domains & Routes**, add `tjkllc.com` and `www.tjkllc.com` (or uncomment `routes` in `wrangler.jsonc` and redeploy).
+3. Enable **Cloudflare Email Routing** for `contact@tjkllc.com` so you can receive Meta domain verification emails.
+
+## Updating Entity / Meta Verification Details
 
 ```bash
 node configure.mjs \
   --domain "tjkllc.com" \
   --email "contact@tjkllc.com" \
-  --location "Your State, USA" \
-  --address "123 Your Registered Street, City, ST 12345, USA" \
-  --phone "+1 (555) 123-4567" \
+  --location "Texas, USA" \
+  --address "5900 Balcones Drive, Suite 100, Austin, TX 78731" \
   --meta-token "PASTE_META_DOMAIN_VERIFICATION_CODE"
 ```
-
-### Quick Meta Checklist
-
-1. **Exact legal name match:** `TJK LLC` is shown in the hero, entity card, footer, Privacy Policy, Terms of Service, and JSON-LD schema.
-2. **Exact address & phone match:** Pass the exact registered business address (and phone, if using phone verification) from your LLC formation documents.
-3. **Domain verification:** In Meta Business Settings -> Brand Safety & Suitability -> Domains, add your domain and paste the `facebook-domain-verification` token via `--meta-token` (or verify via DNS TXT record).
-4. **Domain email:** Set up forwarding for `contact@yourdomain.com` (e.g., free Cloudflare Email Routing) so you can receive Meta's domain-email verification code.
-
-## Preview & Deploy
-
-Preview locally:
-
-```bash
-npx serve .
-```
-
-Deploy as a static site (zero build step) to **Cloudflare Pages**, **Vercel** (`npx vercel --prod`), or **Netlify**.

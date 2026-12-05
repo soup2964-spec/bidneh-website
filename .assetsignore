@@ -1,0 +1,11 @@
+# Exclude repository, configuration, and local tooling files from Cloudflare static assets.
+.git
+.git/**
+.gitignore
+.assetsignore
+.DS_Store
+Thumbs.db
+README.md
+configure.mjs
+site.config.json
+wrangler.jsonc

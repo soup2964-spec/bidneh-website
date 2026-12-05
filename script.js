@@ -2,15 +2,42 @@
   const root = document.documentElement;
   root.classList.add('js');
 
-  // Subtle ambient cursor glow on hero grid
-  const hero = document.querySelector('.hero');
-  if (hero && window.matchMedia('(pointer: fine)').matches) {
-    hero.addEventListener('pointermove', (e) => {
-      const rect = hero.getBoundingClientRect();
-      const x = ((e.clientX - rect.left) / rect.width) * 100;
-      const y = ((e.clientY - rect.top) / rect.height) * 100;
-      hero.style.setProperty('--mx', `${x.toFixed(1)}%`);
-      hero.style.setProperty('--my', `${y.toFixed(1)}%`);
+  // Mobile navigation drawer
+  const siteHeader = document.getElementById('siteHeader');
+  const menuToggle = document.getElementById('menuToggle');
+  const mobileDrawer = document.getElementById('mobileDrawer');
+  if (siteHeader && menuToggle && mobileDrawer) {
+    menuToggle.addEventListener('click', () => {
+      const open = siteHeader.classList.toggle('menu-open');
+      menuToggle.setAttribute('aria-expanded', String(open));
+    });
+    mobileDrawer.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        siteHeader.classList.remove('menu-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  // Interactive System Architecture Matrix readout
+  const matrix = document.getElementById('archMatrix');
+  const readout = document.getElementById('matrixReadout');
+  if (matrix && readout) {
+    const rows = Array.from(matrix.querySelectorAll('.m-row'));
+    const activateRow = (target) => {
+      rows.forEach((r) => r.classList.toggle('is-active', r === target));
+      const text = target.getAttribute('data-status');
+      if (text) readout.textContent = text;
+    };
+    rows.forEach((row) => {
+      row.addEventListener('mouseenter', () => activateRow(row));
+      row.addEventListener('click', () => activateRow(row));
+      row.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          activateRow(row);
+        }
+      });
     });
   }
 
