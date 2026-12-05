@@ -9,3 +9,5 @@ README.md
 configure.mjs
 site.config.json
 wrangler.jsonc
+.wrangler
+.wrangler/**
