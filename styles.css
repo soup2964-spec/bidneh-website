@@ -113,7 +113,7 @@ svg {
     );
 }
 
-/* Architectural Corner-Flourish Frame (signature keeper.ai motif) */
+/* Architectural Minimalist Frame */
 .framed-dark {
   position: relative;
   background-color: var(--forest);
@@ -122,26 +122,12 @@ svg {
 
 .frame-border {
   position: absolute;
-  inset: 18px;
-  border: 1px solid var(--sage-line);
+  inset: 22px;
+  border: 1px solid rgba(244, 241, 234, 0.1);
+  border-radius: 10px;
   pointer-events: none;
   z-index: 2;
 }
-
-.frame-corner {
-  position: absolute;
-  width: 24px;
-  height: 24px;
-  color: var(--sage-light);
-  opacity: 0.65;
-  pointer-events: none;
-  z-index: 3;
-}
-
-.frame-corner--tl { top: 15px; left: 15px; }
-.frame-corner--tr { top: 15px; right: 15px; transform: scaleX(-1); }
-.frame-corner--bl { bottom: 15px; left: 15px; transform: scaleY(-1); }
-.frame-corner--br { bottom: 15px; right: 15px; transform: scale(-1, -1); }
 
 /* Editorial Buttons (Keeper-inspired crisp tracked rectangles)
    ========================================================================== */
@@ -151,12 +137,12 @@ svg {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  padding: 15px 28px;
-  border-radius: var(--radius-btn);
+  padding: 14px 26px;
+  border-radius: 4px;
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 500;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.15em;
   text-transform: uppercase;
   cursor: pointer;
   border: 1px solid transparent;
@@ -211,14 +197,14 @@ svg {
 .site-header--sticky {
   position: sticky;
   top: 0;
-  border-bottom: 1px solid rgba(137, 160, 113, 0.18);
-  background-color: rgba(18, 29, 20, 0.94);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(244, 241, 234, 0.07);
+  background-color: rgba(18, 29, 20, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
 
 .header-inner {
-  height: 82px;
+  height: 76px;
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
@@ -228,15 +214,15 @@ svg {
 .header-left {
   display: flex;
   align-items: center;
-  gap: 22px;
+  gap: 24px;
 }
 
 .brand-wordmark {
   font-family: var(--font-serif);
-  font-style: italic;
+  font-style: normal;
   font-weight: 400;
-  font-size: 31px;
-  letter-spacing: -0.02em;
+  font-size: 25px;
+  letter-spacing: 0.08em;
   color: var(--ivory);
   line-height: 1;
   text-align: center;
@@ -296,7 +282,7 @@ svg {
    ========================================================================== */
 
 .hero-stage {
-  padding: 20px 0 0;
+  padding: 24px 0 0;
   background-color: var(--forest);
   position: relative;
   overflow: visible;
@@ -305,47 +291,47 @@ svg {
 .hero-inner-frame {
   position: relative;
   z-index: 4;
-  padding: 28px 0 36px;
+  padding: 36px 0 44px;
 }
 
 .hero-composition {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(300px, 390px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 385px) minmax(0, 1fr);
   align-items: center;
   gap: 0;
-  min-height: 520px;
+  min-height: 510px;
 }
 
 .hero-title-left {
   position: relative;
   z-index: 9;
   text-align: right;
-  padding-right: 16px;
+  padding-right: 18px;
   align-self: start;
-  margin-top: 38px;
-  margin-right: -46px;
+  margin-top: 42px;
+  margin-right: -34px;
 }
 
 .hero-title-right {
   position: relative;
   z-index: 9;
   text-align: left;
-  padding-left: 16px;
-  margin-left: -46px;
+  padding-left: 18px;
+  margin-left: -34px;
   align-self: center;
-  padding-top: 86px;
+  padding-top: 84px;
 }
 
 .hero-display {
   margin: 0;
   font-family: var(--font-serif);
   font-weight: 400;
-  font-size: clamp(54px, 6.8vw, 96px);
-  line-height: 0.94;
-  letter-spacing: -0.03em;
+  font-size: clamp(54px, 6.4vw, 90px);
+  line-height: 0.95;
+  letter-spacing: -0.035em;
   color: var(--ivory);
-  text-shadow: 0 12px 36px rgba(10, 16, 11, 0.45);
+  text-shadow: 0 10px 32px rgba(10, 16, 11, 0.35);
 }
 
 .hero-display em {
@@ -355,7 +341,7 @@ svg {
 .hero-art-wrap {
   position: relative;
   z-index: 5;
-  margin-bottom: -116px;
+  margin-bottom: -112px;
 }
 
 .hero-art-card {
@@ -363,8 +349,9 @@ svg {
   aspect-ratio: 3 / 4;
   width: 100%;
   overflow: hidden;
+  border-radius: 4px;
   background: #1b281d;
-  box-shadow: 0 32px 72px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 28px 68px rgba(0, 0, 0, 0.38);
 }
 
 .hero-art-card img {
@@ -518,7 +505,8 @@ svg {
 .overview-plate {
   position: relative;
   overflow: hidden;
-  box-shadow: 0 24px 60px rgba(22, 28, 23, 0.14);
+  border-radius: 4px;
+  box-shadow: 0 20px 52px rgba(22, 28, 23, 0.11);
 }
 
 .overview-plate img {
@@ -1336,14 +1324,15 @@ svg {
 
 .contact-panel {
   background: var(--ivory);
-  border: 1px solid var(--border-light);
-  padding: 38px;
+  border: 1px solid rgba(22, 28, 23, 0.08);
+  border-radius: 8px;
+  padding: 40px;
 }
 
 .contact-panel h3 {
   margin: 0 0 8px;
   font-family: var(--font-serif);
-  font-weight: 500;
+  font-weight: 400;
   font-size: 28px;
   letter-spacing: -0.02em;
 }
@@ -1361,7 +1350,8 @@ svg {
   gap: 12px;
   padding: 13px 16px;
   background: var(--cream-soft);
-  border: 1px solid var(--border-light);
+  border: 1px solid rgba(22, 28, 23, 0.08);
+  border-radius: 4px;
   margin-bottom: 24px;
 }
 
@@ -1373,7 +1363,8 @@ svg {
 }
 
 .copy-btn {
-  border: 1px solid var(--border-light-strong);
+  border: 1px solid rgba(22, 28, 23, 0.16);
+  border-radius: 3px;
   background: var(--ivory);
   color: var(--ink);
   font-family: var(--font-mono);
@@ -1428,8 +1419,8 @@ svg {
   font-size: 14.5px;
   color: var(--ink);
   background: var(--cream-soft);
-  border: 1px solid var(--border-light);
-  border-radius: 2px;
+  border: 1px solid rgba(22, 28, 23, 0.1);
+  border-radius: 4px;
   outline: none;
   transition: border-color 0.16s ease, background-color 0.16s ease;
 }
@@ -1456,8 +1447,9 @@ svg {
   position: relative;
   background: var(--forest);
   color: var(--ivory);
-  padding: 38px;
-  border: 1px solid var(--sage-line);
+  padding: 40px;
+  border: 1px solid rgba(244, 241, 234, 0.08);
+  border-radius: 8px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1489,9 +1481,10 @@ svg {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: #b7d29d;
-  background: rgba(99, 121, 75, 0.25);
-  border: 1px solid rgba(137, 160, 113, 0.36);
-  padding: 4px 10px;
+  background: rgba(99, 121, 75, 0.18);
+  border: 1px solid rgba(137, 160, 113, 0.25);
+  border-radius: 999px;
+  padding: 4px 11px;
 }
 
 .pill-verified::before {
@@ -1520,7 +1513,7 @@ svg {
   margin: 0 0 28px;
   padding: 0;
   list-style: none;
-  border-top: 1px solid var(--border-dark);
+  border-top: 1px solid rgba(244, 241, 234, 0.09);
 }
 
 .legal-specs li,
@@ -1530,7 +1523,7 @@ svg {
   align-items: baseline;
   gap: 16px;
   padding: 13px 0;
-  border-bottom: 1px solid var(--border-dark);
+  border-bottom: 1px solid rgba(244, 241, 234, 0.09);
   font-size: 13.5px;
 }
 
@@ -1571,7 +1564,8 @@ svg {
   letter-spacing: 0.12em;
   text-transform: uppercase;
   padding: 10px 14px;
-  border: 1px solid var(--sage-line);
+  border: 1px solid rgba(244, 241, 234, 0.16);
+  border-radius: 4px;
   color: var(--ivory);
   transition: background-color 0.16s ease, border-color 0.16s ease;
 }
@@ -1619,7 +1613,7 @@ svg {
   background-color: var(--forest-deep);
   color: var(--ink-on-dark-muted);
   padding: 36px 0 44px;
-  border-top: 1px solid rgba(137, 160, 113, 0.16);
+  border-top: 1px solid rgba(244, 241, 234, 0.08);
 }
 
 .footer-inner {
@@ -1670,7 +1664,8 @@ svg {
   max-width: 780px;
   margin: 0 auto;
   background: var(--ivory);
-  border: 1px solid var(--border-light);
+  border: 1px solid rgba(22, 28, 23, 0.08);
+  border-radius: 8px;
   padding: 52px;
 }
 
@@ -1810,13 +1805,9 @@ svg {
   }
 
   .frame-border {
-    inset: 10px;
+    inset: 12px;
+    border-radius: 8px;
   }
-
-  .frame-corner--tl { top: 7px; left: 7px; }
-  .frame-corner--tr { top: 7px; right: 7px; }
-  .frame-corner--bl { bottom: 7px; left: 7px; }
-  .frame-corner--br { bottom: 7px; right: 7px; }
 
   .header-inner {
     height: 70px;
